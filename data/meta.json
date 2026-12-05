@@ -1,6 +1,6 @@
 {
-  "lastFetchedAt": "2026-12-04T20:40:39.463Z",
-  "lastFetchedAtApi": "20261205054039",
+  "lastFetchedAt": "2026-12-05T20:40:35.997Z",
+  "lastFetchedAtApi": "20261206054035",
   "count": 10853,
   "conditionCount": 10899,
   "conditionedRatio": 1,
@@ -26,7 +26,7 @@
   "viewsCoverage": 0.999,
   "phoneCoverage": 1,
   "schemaVersion": 1,
-  "prunedDeleted": 2,
+  "prunedDeleted": 0,
   "detailShards": 40,
   "aiEnriched": 519,
   "aiWithAmount": 158
