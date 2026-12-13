@@ -1,13 +1,13 @@
 {
-  "lastFetchedAt": "2026-12-12T20:40:36.981Z",
-  "lastFetchedAtApi": "20261213054036",
-  "count": 10840,
-  "conditionCount": 10877,
+  "lastFetchedAt": "2026-12-13T20:40:49.537Z",
+  "lastFetchedAtApi": "20261214054049",
+  "count": 10844,
+  "conditionCount": 10881,
   "conditionedRatio": 1,
   "unknownCodePrefixes": [
     {
       "prefix": "JA03",
-      "rows": 56897
+      "rows": 56917
     },
     {
       "prefix": "JA22",
