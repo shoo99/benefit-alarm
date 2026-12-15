@@ -1,3 +1,7 @@
 {
-  "promo": { "on": true, "code": "TEST_01M9W27MBNPAMVGP8WB6WWQ01F", "amount": 1 }
+  "promo": {
+    "on": true,
+    "code": "01M9W27MBNPAMVGP8WB6WWQ01F",
+    "amount": 1
+  }
 }
