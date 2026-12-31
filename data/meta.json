@@ -1,13 +1,13 @@
 {
-  "lastFetchedAt": "2026-12-30T20:40:38.732Z",
-  "lastFetchedAtApi": "20261231054038",
-  "count": 10829,
-  "conditionCount": 10850,
+  "lastFetchedAt": "2026-12-31T20:40:35.244Z",
+  "lastFetchedAtApi": "20270101054035",
+  "count": 10839,
+  "conditionCount": 10860,
   "conditionedRatio": 1,
   "unknownCodePrefixes": [
     {
       "prefix": "JA03",
-      "rows": 56920
+      "rows": 57007
     },
     {
       "prefix": "JA22",
@@ -26,8 +26,8 @@
   "viewsCoverage": 0.999,
   "phoneCoverage": 1,
   "schemaVersion": 1,
-  "prunedDeleted": 5,
+  "prunedDeleted": 3,
   "detailShards": 40,
   "aiEnriched": 519,
-  "aiWithAmount": 156
+  "aiWithAmount": 159
 }
